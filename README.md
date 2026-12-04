@@ -36,3 +36,6 @@
 - [P7: Student Management System with Classes](set2/p7/) - Models students, a subject, and a section with classes.
   - Run: `python set2/p7/p7_classes.py`
   - ![P7 section roster and grade validation](set2/p7/screenshots/p7_sample_run.png)
+
+- [P8: Inheritance and Polymorphism](set2/p8/) - Shows how student and teacher classes share a parent and customize their introductions.
+  - Run: `python set2/p8/p8_inheritance.py`
