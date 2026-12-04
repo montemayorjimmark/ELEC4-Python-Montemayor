@@ -28,3 +28,6 @@
 - [P5: Student Information File System](set2/p5/) - Saves student records to a text file and loads them when the program starts.
   - Run: `python set2/p5/p5_file_system.py`
   - ![P5 student records after reopening the program](set2/p5/screenshots/p5_reopened.png)
+
+- [P6: Recursion Toolkit](set2/p6/) - Uses recursive functions for factorial, Fibonacci, sums, and list search.
+  - Run: `python set2/p6/p6_recursion.py`
