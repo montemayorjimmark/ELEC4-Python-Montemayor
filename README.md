@@ -32,3 +32,6 @@
 - [P6: Recursion Toolkit](set2/p6/) - Uses recursive functions for factorial, Fibonacci, sums, and list search.
   - Run: `python set2/p6/p6_recursion.py`
   - ![P6 sample results for all four recursive functions](set2/p6/screenshots/p6_sample_run.png)
+
+- [P7: Student Management System with Classes](set2/p7/) - Models students, a subject, and a section with classes.
+  - Run: `python set2/p7/p7_classes.py`
