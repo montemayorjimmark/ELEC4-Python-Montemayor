@@ -39,3 +39,4 @@
 
 - [P8: Inheritance and Polymorphism](set2/p8/) - Shows how student and teacher classes share a parent and customize their introductions.
   - Run: `python set2/p8/p8_inheritance.py`
+  - ![P8 student and teacher introductions](set2/p8/screenshots/p8_sample_run.png)
