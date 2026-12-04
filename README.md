@@ -22,3 +22,8 @@
   - Run: `python set1/p4/p4_exceptions.py`
   - ![P4 invalid number and division by zero](set1/p4/screenshots/p4_division_errors.png)
   - ![P4 missing file and invalid menu choice](set1/p4/screenshots/p4_file_menu_errors.png)
+
+## Set 2
+
+- [P5: Student Information File System](set2/p5/) - Saves student records to a text file and loads them when the program starts.
+  - Run: `python set2/p5/p5_file_system.py`
